@@ -1,7 +1,7 @@
 {
   "_comment": "Tracks IETF/OpenID drafts implemented in this PoC. Updated daily by the standards-tracker GitHub Actions workflow. Set implemented_rev when the PoC code is updated to match a new revision.",
   "_tracking_policy": "docs/standards-tracking.md",
-  "last_checked": "2026-12-02",
+  "last_checked": "2026-12-03",
   "wg_feeds": [
     {
       "name": "IETF WIMSE WG",
@@ -25,7 +25,7 @@
         "federation",
         "connect"
       ],
-      "last_guid": "https://openid.net/?p=77344",
+      "last_guid": "https://openid.net/?p=78886",
       "note": "Catches OIDF spec publications, errata, and public review periods"
     }
   ],
@@ -1507,6 +1507,38 @@
       "first_seen": "2026-11-23",
       "wg": "IETF OAuth WG",
       "datatracker_url": "https://datatracker.ietf.org/doc/draft-hood-oauth-over-agtp/"
+    },
+    {
+      "id": "draft-das-wimse-fanout",
+      "label": "How Far Can an Agent's Authority Spread? Depth and Fan-Out Limits for Machine-to-Machine Delegation Cascades",
+      "status": "discovered",
+      "first_seen": "2026-12-02",
+      "wg": "IETF WIMSE WG",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-das-wimse-fanout/"
+    },
+    {
+      "id": "draft-das-wimse-cap-lifecycle",
+      "label": "Lifecycle of One-Time Capability Tokens: Attested Issuance, Cascade Revocation and Holder Migration",
+      "status": "discovered",
+      "first_seen": "2026-12-02",
+      "wg": "IETF WIMSE WG",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-das-wimse-cap-lifecycle/"
+    },
+    {
+      "id": "draft-cadena-oauth-task-basis",
+      "label": "The task_basis Claim: Recording the Basis on Which a Task Was Created",
+      "status": "discovered",
+      "first_seen": "2026-12-03",
+      "wg": "IETF OAuth WG",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-cadena-oauth-task-basis/"
+    },
+    {
+      "id": "draft-correa-oauth-aat-flow-labels",
+      "label": "Flow Labels for Attenuating Agent Tokens",
+      "status": "discovered",
+      "first_seen": "2026-12-03",
+      "wg": "IETF OAuth WG",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-correa-oauth-aat-flow-labels/"
     }
   ]
 }
