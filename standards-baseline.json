@@ -1,7 +1,7 @@
 {
   "_comment": "Tracks IETF/OpenID drafts implemented in this PoC. Updated daily by the standards-tracker GitHub Actions workflow. Set implemented_rev when the PoC code is updated to match a new revision.",
   "_tracking_policy": "docs/standards-tracking.md",
-  "last_checked": "2026-12-03",
+  "last_checked": "2026-12-04",
   "wg_feeds": [
     {
       "name": "IETF WIMSE WG",
@@ -1539,6 +1539,22 @@
       "first_seen": "2026-12-03",
       "wg": "IETF OAuth WG",
       "datatracker_url": "https://datatracker.ietf.org/doc/draft-correa-oauth-aat-flow-labels/"
+    },
+    {
+      "id": "draft-urien-wimse-hnbai",
+      "label": "Hardware and Network Bound Agentic Identities",
+      "status": "discovered",
+      "first_seen": "2026-12-04",
+      "wg": "IETF WIMSE WG",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-urien-wimse-hnbai/"
+    },
+    {
+      "id": "draft-nennemann-wimse-ect",
+      "label": "Execution Context Tokens for Distributed Agentic Workflows",
+      "status": "discovered",
+      "first_seen": "2026-12-03",
+      "wg": "IETF WIMSE WG",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-nennemann-wimse-ect/"
     }
   ]
 }
