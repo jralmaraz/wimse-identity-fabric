@@ -1,7 +1,7 @@
 {
   "_comment": "Tracks IETF/OpenID drafts implemented in this PoC. Updated daily by the standards-tracker GitHub Actions workflow. Set implemented_rev when the PoC code is updated to match a new revision.",
   "_tracking_policy": "docs/standards-tracking.md",
-  "last_checked": "2026-12-08",
+  "last_checked": "2026-12-09",
   "wg_feeds": [
     {
       "name": "IETF WIMSE WG",
@@ -1555,6 +1555,14 @@
       "first_seen": "2026-12-03",
       "wg": "IETF WIMSE WG",
       "datatracker_url": "https://datatracker.ietf.org/doc/draft-nennemann-wimse-ect/"
+    },
+    {
+      "id": "draft-mishra-wimse-agent-instance-lifecycle",
+      "label": "Identifier Lifecycle and Lineage for Ephemeral AI Agent Instances",
+      "status": "discovered",
+      "first_seen": "2026-12-09",
+      "wg": "IETF WIMSE WG",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-mishra-wimse-agent-instance-lifecycle/"
     }
   ]
 }
