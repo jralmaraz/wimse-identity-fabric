@@ -1,7 +1,7 @@
 {
   "_comment": "Tracks IETF/OpenID drafts implemented in this PoC. Updated daily by the standards-tracker GitHub Actions workflow. Set implemented_rev when the PoC code is updated to match a new revision.",
   "_tracking_policy": "docs/standards-tracking.md",
-  "last_checked": "2026-12-11",
+  "last_checked": "2026-12-12",
   "wg_feeds": [
     {
       "name": "IETF WIMSE WG",
@@ -746,7 +746,7 @@
       "status": "active-draft",
       "wg": "IETF OAuth WG",
       "datatracker_url": "https://datatracker.ietf.org/doc/draft-ietf-oauth-v2-1/",
-      "last_known_rev": "17",
+      "last_known_rev": "18",
       "implemented_rev": null,
       "api_url": "https://datatracker.ietf.org/api/v1/doc/document/draft-ietf-oauth-v2-1/",
       "source_repo": null,
@@ -1571,6 +1571,14 @@
       "first_seen": "2026-12-10",
       "wg": "IETF OAuth WG",
       "datatracker_url": "https://datatracker.ietf.org/doc/draft-garg-oauth-revocation-acknowledgement/"
+    },
+    {
+      "id": "draft-ezell-wimse-delegation-interop-profile",
+      "label": "Interoperability Profile for Cross-Runtime Agentic Delegation and Execution Provenance",
+      "status": "discovered",
+      "first_seen": "2026-12-11",
+      "wg": "IETF WIMSE WG",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-ezell-wimse-delegation-interop-profile/"
     }
   ]
 }
