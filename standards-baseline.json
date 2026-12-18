@@ -1,7 +1,7 @@
 {
   "_comment": "Tracks IETF/OpenID drafts implemented in this PoC. Updated daily by the standards-tracker GitHub Actions workflow. Set implemented_rev when the PoC code is updated to match a new revision.",
   "_tracking_policy": "docs/standards-tracking.md",
-  "last_checked": "2026-12-17",
+  "last_checked": "2026-12-18",
   "wg_feeds": [
     {
       "name": "IETF WIMSE WG",
@@ -25,7 +25,7 @@
         "federation",
         "connect"
       ],
-      "last_guid": "https://openid.net/?p=78886",
+      "last_guid": "https://openid.net/?p=79825",
       "note": "Catches OIDF spec publications, errata, and public review periods"
     }
   ],
@@ -1587,6 +1587,14 @@
       "first_seen": "2026-12-12",
       "wg": "IETF OAuth WG",
       "datatracker_url": "https://datatracker.ietf.org/doc/draft-mcguinness-oauth-jwt-grant-pop/"
+    },
+    {
+      "id": "draft-parecki-oauth-dpop-device-flow",
+      "label": "DPoP for the OAuth 2.0 Device Authorization Grant",
+      "status": "discovered",
+      "first_seen": "2026-12-18",
+      "wg": "IETF OAuth WG",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-parecki-oauth-dpop-device-flow/"
     }
   ]
 }
