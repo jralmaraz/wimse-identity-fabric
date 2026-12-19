@@ -1,7 +1,7 @@
 {
   "_comment": "Tracks IETF/OpenID drafts implemented in this PoC. Updated daily by the standards-tracker GitHub Actions workflow. Set implemented_rev when the PoC code is updated to match a new revision.",
   "_tracking_policy": "docs/standards-tracking.md",
-  "last_checked": "2026-12-18",
+  "last_checked": "2026-12-19",
   "wg_feeds": [
     {
       "name": "IETF WIMSE WG",
@@ -1595,6 +1595,54 @@
       "first_seen": "2026-12-18",
       "wg": "IETF OAuth WG",
       "datatracker_url": "https://datatracker.ietf.org/doc/draft-parecki-oauth-dpop-device-flow/"
+    },
+    {
+      "id": "draft-kmbr-wimse-agent-directive-signing",
+      "label": "Cryptographic Signing and Verification of Agent Directives",
+      "status": "discovered",
+      "first_seen": "2026-12-18",
+      "wg": "IETF WIMSE WG",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-kmbr-wimse-agent-directive-signing/"
+    },
+    {
+      "id": "draft-mcguinness-oauth-domain-authorized-issuer",
+      "label": "OAuth Domain-Authorized Issuer Trust Method",
+      "status": "discovered",
+      "first_seen": "2026-12-19",
+      "wg": "IETF OAuth WG",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-mcguinness-oauth-domain-authorized-issuer/"
+    },
+    {
+      "id": "draft-mcguinness-oauth-id-assertion-framework",
+      "label": "OAuth Trust Framework for JWT Authorization Grants",
+      "status": "discovered",
+      "first_seen": "2026-12-19",
+      "wg": "IETF OAuth WG",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-mcguinness-oauth-id-assertion-framework/"
+    },
+    {
+      "id": "draft-ietf-oauth-actor-profile",
+      "label": "OAuth Actor Profile for Delegation",
+      "status": "discovered",
+      "first_seen": "2026-12-18",
+      "wg": "IETF OAuth WG",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-ietf-oauth-actor-profile/"
+    },
+    {
+      "id": "draft-jejelowo-oauth-delegated-grant-chains",
+      "label": "Cross-Organization Delegated Grants: An OAuth Profile for Actor Chains, Attenuating Authorization Details and Token Status",
+      "status": "discovered",
+      "first_seen": "2026-12-18",
+      "wg": "IETF OAuth WG",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-jejelowo-oauth-delegated-grant-chains/"
+    },
+    {
+      "id": "draft-ietf-oauth-as-metadata-dpop-required",
+      "label": "OAuth Authorization Server Metadata Parameter for Requiring DPoP",
+      "status": "discovered",
+      "first_seen": "2026-12-18",
+      "wg": "IETF OAuth WG",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-ietf-oauth-as-metadata-dpop-required/"
     }
   ]
 }
