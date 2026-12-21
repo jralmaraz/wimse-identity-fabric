@@ -1,7 +1,7 @@
 {
   "_comment": "Tracks IETF/OpenID drafts implemented in this PoC. Updated daily by the standards-tracker GitHub Actions workflow. Set implemented_rev when the PoC code is updated to match a new revision.",
   "_tracking_policy": "docs/standards-tracking.md",
-  "last_checked": "2026-12-20",
+  "last_checked": "2026-12-21",
   "wg_feeds": [
     {
       "name": "IETF WIMSE WG",
@@ -1643,6 +1643,14 @@
       "first_seen": "2026-12-18",
       "wg": "IETF OAuth WG",
       "datatracker_url": "https://datatracker.ietf.org/doc/draft-ietf-oauth-as-metadata-dpop-required/"
+    },
+    {
+      "id": "draft-mcguinness-oauth-client-capabilities",
+      "label": "OAuth 2.0 Client Capabilities",
+      "status": "discovered",
+      "first_seen": "2026-12-21",
+      "wg": "IETF OAuth WG",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-mcguinness-oauth-client-capabilities/"
     }
   ]
 }
