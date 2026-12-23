@@ -1,7 +1,7 @@
 {
   "_comment": "Tracks IETF/OpenID drafts implemented in this PoC. Updated daily by the standards-tracker GitHub Actions workflow. Set implemented_rev when the PoC code is updated to match a new revision.",
   "_tracking_policy": "docs/standards-tracking.md",
-  "last_checked": "2026-12-22",
+  "last_checked": "2026-12-23",
   "wg_feeds": [
     {
       "name": "IETF WIMSE WG",
@@ -1659,6 +1659,22 @@
       "first_seen": "2026-12-22",
       "wg": "IETF OAuth WG",
       "datatracker_url": "https://datatracker.ietf.org/doc/draft-starkware-oauth-sd-jwt-zk-policy/"
+    },
+    {
+      "id": "draft-carleton-workload-authz-grant",
+      "label": "Workload Authorization Grant",
+      "status": "discovered",
+      "first_seen": "2026-12-22",
+      "wg": "IETF WIMSE WG",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-carleton-workload-authz-grant/"
+    },
+    {
+      "id": "draft-garg-oauth-grant-identifier",
+      "label": "Grant Identity for OAuth Delegated Grants",
+      "status": "discovered",
+      "first_seen": "2026-12-23",
+      "wg": "IETF OAuth WG",
+      "datatracker_url": "https://datatracker.ietf.org/doc/draft-garg-oauth-grant-identifier/"
     }
   ]
 }
